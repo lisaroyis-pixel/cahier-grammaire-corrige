@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="46 fiches de grammaire avec corrigés interactifs de niveau 4, utilisables hors ligne." />
+    <title>Cahier de grammaire – Corrigé interactif autonome</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="site-shell">
+      <header class="topbar">
+        <div class="brand-mark" aria-hidden="true">✓</div>
+        <div>
+          <p class="eyebrow">Cahier de grammaire · 2026-2027</p>
+          <h1>Corrigé interactif <span>— 46 fiches</span></h1>
+        </div>
+        <div class="offline-badge">100 % autonome · aucune IA</div>
+      </header>
+
+      <div class="workspace">
+        <aside class="library-panel" aria-label="Table des matières">
+          <div class="sidebar-title"><span>Table des matières</span><strong>46</strong></div>
+          <label class="search-label" for="fiche-search">Rechercher une notion</label>
+          <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="fiche-search" placeholder="Ex. imparfait, homophones…" /></div>
+          <label class="search-label month-label" for="month-filter">Mois</label>
+          <select id="month-filter"></select>
+          <p class="result-count" id="result-count"></p>
+          <nav class="book-list" id="book-list"></nav>
+        </aside>
+
+        <section class="viewer-panel" aria-label="Fiche et corrigé">
+          <div class="viewer-heading">
+            <div><p class="eyebrow" id="fiche-meta"></p><h2 id="fiche-title"></h2></div>
+            <div class="legend"><i aria-hidden="true"></i> Les réponses apparaissent en rouge</div>
+          </div>
+          <div class="worksheet-layout" id="worksheet-layout">
+            <figure class="original-page">
+              <a id="fiche-link" target="_blank" rel="noreferrer"><img id="fiche-image" alt="" /></a>
+              <figcaption>Fiche originale exacte · clique sur la page pour l’agrandir</figcaption>
+            </figure>
+            <aside class="answer-sheet" id="answer-sheet" aria-label="Corrigé">
+              <button class="reveal-button" id="reveal-button" aria-expanded="false"><span aria-hidden="true">✓</span>Afficher le corrigé</button>
+              <div class="answer-content" id="answer-content"></div>
+            </aside>
+          </div>
+          <div class="page-controls" aria-label="Navigation entre les fiches">
+            <button id="previous">← Fiche précédente</button>
+            <div class="progress-label"><span id="current-number">1</span><i></i><span>46</span></div>
+            <button id="next">Fiche suivante →</button>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+CAHIER DE GRAMMAIRE — SITE AUTONOME
+
+1. Décompressez le fichier ZIP.
+2. Ouvrez index.html dans Chrome, Safari, Firefox ou Edge.
+3. Le site fonctionne sans Internet, sans compte et sans intelligence artificielle.
+
+Pour le publier en ligne, déposez simplement le dossier complet sur GitHub Pages, Netlify ou tout autre hébergeur de fichiers statiques.
